@@ -2,27 +2,27 @@ class Cyscan < Formula
   desc     "Cybrium Scan — fast multi-language SAST engine"
   homepage "https://github.com/cybrium-ai/cyscan"
   license  "Apache-2.0"
-  version  "1.2.6"
+  version  "1.2.7"
 
   on_macos do
     on_arm do
-      url    "https://github.com/cybrium-ai/cyscan/releases/download/v1.2.6/cyscan_1.2.6_aarch64-apple-darwin.tar.gz"
-      sha256 "92c131b025e5c8e63566b8649ae286f3e7136ff575ad9cd2ca642a989db9cce2"
+      url    "https://github.com/cybrium-ai/cyscan/releases/download/v1.2.7/cyscan_1.2.7_aarch64-apple-darwin.tar.gz"
+      sha256 "ba87b7cc57d3b9a80f0a67dfc0b3e6d5a4f0e8a0fb93e1ea327dadc216cade00"
     end
     on_intel do
-      url    "https://github.com/cybrium-ai/cyscan/releases/download/v1.2.6/cyscan_1.2.6_x86_64-apple-darwin.tar.gz"
-      sha256 "3f441d484fd46d49fc29ce7e2cf0d1adf257ada9524a0838fff9e38880dacafc"
+      url    "https://github.com/cybrium-ai/cyscan/releases/download/v1.2.7/cyscan_1.2.7_x86_64-apple-darwin.tar.gz"
+      sha256 "62c5fb12d91f0e2125525a1a996f7b7e282e17db8aff09c4f326bca8f1b4c08a"
     end
   end
 
   on_linux do
     on_arm do
-      url    "https://github.com/cybrium-ai/cyscan/releases/download/v1.2.6/cyscan_1.2.6_aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1dda6888894b1966caf22b55b784baf2ec3e6a5a8463b466e4f90ad7b093134d"
+      url    "https://github.com/cybrium-ai/cyscan/releases/download/v1.2.7/cyscan_1.2.7_aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "93190bef7bdd303490342e8acf5fc08f0efae50202454cb02c2ef96f57bbd5df"
     end
     on_intel do
-      url    "https://github.com/cybrium-ai/cyscan/releases/download/v1.2.6/cyscan_1.2.6_x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "10236bf0c3bad645b90be184816fb54aac5343444bc3cf35c977b5883b0828ff"
+      url    "https://github.com/cybrium-ai/cyscan/releases/download/v1.2.7/cyscan_1.2.7_x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0b2158a09647178740b43b2509ad65cbca2ab83232e83bcda1b396a02059c909"
     end
   end
 
